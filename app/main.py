@@ -18,7 +18,7 @@ if not OPENAI_API_KEY:
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1")
 
 from langchain_openai import ChatOpenAI
-from langchain.prompts import ChatPromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 
 app = FastAPI(title="ABAP Suggestion API - DESCRIBE TABLE Replacement (Suggestion Only)")
