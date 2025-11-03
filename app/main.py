@@ -123,7 +123,7 @@ def llm_assess_and_prompt(unit: Unit) -> Dict[str, str]:
     except Exception as e:
         raise HTTPException(status_code=502, detail=f"LLM call failed: {e}")
 
-@app.post("/assess-describe-table-suggestions")
+@app.post("/assess")
 async def assess_describe_table_suggestions(units: List[Unit]) -> List[Dict[str, Any]]:
     out: List[Dict[str, Any]] = []
     for u in units:
